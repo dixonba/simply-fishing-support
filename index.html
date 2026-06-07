@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Simply Fishing — Support</title>
+<meta name="description" content="Support for Simply Fishing — a quiet solunar calendar and catch log for iPhone, Apple Watch, and Mac." />
+<meta name="theme-color" content="#0E1D38" />
+<style>
+  :root {
+    --bg: #0E1D38;
+    --bg-2: #172A4A;
+    --card: #14243A;
+    --border: rgba(122, 155, 194, 0.28);
+    --text: #E8EEF6;
+    --muted: #93A6C2;
+    --gold: #E9B53D;
+    --gold-2: #CF9A26;
+    --water: #46C2AD;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(120% 80% at 50% 0%, var(--bg-2) 0%, var(--bg) 55%, #070F22 100%);
+    color: var(--text);
+    line-height: 1.55;
+    min-height: 100vh;
+  }
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+  }
+  header { text-align: center; margin-bottom: 40px; }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 6px;
+  }
+  .logo svg { width: 44px; height: 44px; }
+  .logo h1 {
+    font: 600 28px/1.1 ui-serif, "New York", Georgia, serif;
+    margin: 0;
+    background: linear-gradient(180deg, var(--gold) 0%, var(--gold-2) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  header p {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 18px 0;
+  }
+  h2 {
+    font: 600 17px/1.2 ui-serif, "New York", Georgia, serif;
+    margin: 0 0 12px;
+    color: var(--gold);
+  }
+  h3 {
+    font: 600 14.5px/1.3 -apple-system, sans-serif;
+    margin: 18px 0 4px;
+    color: var(--text);
+  }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); font-size: 13px; }
+  a { color: var(--water); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .email-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 16px;
+    background: rgba(233, 181, 61, 0.10);
+    border: 1px solid rgba(233, 181, 61, 0.35);
+    border-radius: 10px;
+    font-size: 15px;
+  }
+  .email-row .label {
+    color: var(--muted);
+    font-size: 12.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-right: 4px;
+  }
+  .email-row a {
+    color: var(--gold);
+    font-weight: 600;
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  }
+  ul { margin: 8px 0 0; padding-left: 22px; }
+  li { margin: 5px 0; }
+  details {
+    border-top: 1px solid var(--border);
+    padding: 12px 0;
+  }
+  details:first-of-type { border-top: 0; padding-top: 4px; }
+  details summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--text);
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14.5px;
+  }
+  details summary::after {
+    content: "+";
+    color: var(--muted);
+    font-weight: 400;
+    font-size: 18px;
+    transition: transform 0.2s;
+  }
+  details[open] summary::after { content: "−"; }
+  details > *:not(summary) {
+    margin-top: 10px;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  footer {
+    text-align: center;
+    margin-top: 40px;
+    color: var(--muted);
+    font-size: 12.5px;
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="logo">
+      <!-- Simply Fishing icon (gold fish, simplified) -->
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="g" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#E9B53D"/>
+            <stop offset="100%" stop-color="#CF9A26"/>
+          </linearGradient>
+        </defs>
+        <rect width="100" height="100" rx="22" fill="#0E1D38"/>
+        <path d="M 20 45 C 20 30, 38 22, 55 24 C 70 26, 78 36, 80 45 L 88 35 C 89 45, 89 55, 88 65 L 80 55 C 78 64, 70 74, 55 76 C 38 78, 20 70, 20 55 Z" fill="url(#g)"/>
+        <circle cx="33" cy="40" r="3.5" fill="#0E1D38"/>
+        <path d="M 25 80 Q 35 75, 45 80 T 65 80 T 85 80" stroke="url(#g)" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.85"/>
+      </svg>
+      <h1>Simply Fishing</h1>
+    </div>
+    <p>Support · v1.7+ · iPhone, Apple Watch, and Mac</p>
+  </header>
+
+  <section class="card">
+    <h2>Get in touch</h2>
+    <p>For bug reports, feature requests, install help, or anything else, send a note to:</p>
+    <div class="email-row">
+      <span class="label">Email</span>
+      <a href="mailto:dixonappsupport@gmail.com">dixonappsupport@gmail.com</a>
+    </div>
+    <p class="muted" style="margin-top: 12px;">Replies usually within 1&ndash;2 business days. Please include your device (iPhone / iPad / Mac / Apple Watch model) and the app version (shown at the bottom of the day detail screen).</p>
+  </section>
+
+  <section class="card">
+    <h2>Frequently asked</h2>
+
+    <details open>
+      <summary>How are my catches synced between devices?</summary>
+      <p>Through your own private iCloud. When you log a catch on your iPhone, it syncs automatically to your Mac and Apple Watch via your iCloud account &mdash; usually within a few seconds. There is no Simply Fishing server. Your data never leaves your iCloud.</p>
+    </details>
+
+    <details>
+      <summary>Does the Apple Watch app work without my iPhone?</summary>
+      <p>Yes &mdash; especially on cellular Apple Watch models. The solunar calendar, day detail, log-catch flow, and complications all run locally on the Watch. Catches you log on a standalone cellular Watch sync to CloudKit directly. Wi-Fi-only Watches sync when they next see Wi-Fi.</p>
+    </details>
+
+    <details>
+      <summary>Why don't I see a new catch on my Mac right away?</summary>
+      <p>CloudKit usually propagates within a few seconds, but it can be slower if the Mac has been asleep. Bringing Simply Fishing to the foreground triggers a manual flush, which usually pulls any pending changes through within a second or two.</p>
+    </details>
+
+    <details>
+      <summary>Will you add a social feed / leaderboard / follower system?</summary>
+      <p>No. Simply Fishing is intentionally a single-user tool. The point is a quiet utility for your own planning and memory &mdash; not another stream to manage.</p>
+    </details>
+
+    <details>
+      <summary>Is there a subscription, or in-app purchase?</summary>
+      <p>No. One purchase covers the iPhone, iPad, Mac, and Apple Watch versions forever, with no in-app upgrades, ads, or trial-to-paid mechanics.</p>
+    </details>
+
+    <details>
+      <summary>What does the 1&ndash;5 fish rating mean?</summary>
+      <p>It's a combined solunar + weather score for each day. 5 fish = peak conditions (often a full or new moon with mild weather and good major periods overlapping daylight). 1 fish = unfavourable. It's a planning aid, not a guarantee &mdash; fish, like people, sometimes ignore the schedule.</p>
+    </details>
+
+    <details>
+      <summary>Where does the weather come from?</summary>
+      <p>Open-Meteo &mdash; an open-source, ad-free weather API. We cache the forecast on disk so the calendar still works at the lake when you don't have signal.</p>
+    </details>
+
+    <details>
+      <summary>Can I change the map style?</summary>
+      <p>Yes. Tap the layers icon in the top right of the map. Three styles: USGS Topo (default), OpenTopoMap, and Apple Standard. Tiles for areas where you've logged catches are cached for offline use.</p>
+    </details>
+  </section>
+
+  <section class="card">
+    <h2>Privacy summary</h2>
+    <ul>
+      <li>No analytics. No tracking. No third-party SDKs.</li>
+      <li>Your catches, photos, locations, and notes live in your own iCloud Private Database. No copy exists on the developer's servers &mdash; because there are no developer servers.</li>
+      <li>Weather requests go to Open-Meteo over HTTPS and are not associated with your identity.</li>
+      <li>Location is requested only when you tap "Log my catch!" or "Use my location"; never tracked in the background.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Brady Dixon &middot; <a href="https://github.com/dixonba/simple-fishing">GitHub</a></p>
+  </footer>
+</main>
+</body>
+</html>
